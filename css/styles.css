@@ -2021,6 +2021,60 @@ button:focus-visible {
   line-height: 1.75;
 }
 
+.experience-project {
+  margin-top: 25px;
+  padding-top: 21px;
+  border-top: 1px solid rgb(133 171 222 / 12%);
+}
+
+.experience-detail-title {
+  margin: 0;
+  color: #d7e5f7;
+  font-size: 0.96rem;
+  font-weight: 550;
+  line-height: 1.55;
+}
+
+.experience-overview-label {
+  margin-top: 17px;
+}
+
+.experience-project .experience-description {
+  margin-top: 6px;
+}
+
+.experience-details {
+  display: grid;
+  gap: 23px;
+  margin-top: 25px;
+}
+
+.experience-detail-group {
+  min-width: 0;
+}
+
+.experience-detail-group > .experience-detail-title {
+  margin-bottom: 11px;
+}
+
+.experience-responsibilities {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.experience-responsibilities li {
+  padding-left: 3px;
+}
+
+.experience-responsibilities li::marker {
+  color: #8fc2ff;
+}
+
 @media (max-width: 600px) {
   .experience-section {
     padding-right: 22px;
